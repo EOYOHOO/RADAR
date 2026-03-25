@@ -4,4 +4,4 @@ In `/CodeSearchNet-C`, we only include 300 examples from the CodeSearchNet-C dat
 You can access the full  `CodeSearchNet-C` dataset from the [link](https://drive.google.com/file/d/1djYReTHiTAPNuF8oZ0AM2dly1wnAOh9s/view?usp=sharing).  
 You can access the full  `CodeSearchNet` dataset from the [link](https://github.com/microsoft/CodeBERT/tree/master/UniXcoder/downstream-tasks/code-search).  
 
-We have released the  **RADAR-UniXcoder** implementation.  
+We have released the  **RADAR-UniXcoder** implementation in `/RADAR-Code`.  
