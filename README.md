@@ -1,7 +1,7 @@
 # RADAR
 We provide the code for **RADAR**.  
 In `/CodeSearchNet-C`, we only include 300 examples from the CodeSearchNet-C dataset for **Java** and **Python**.  
-You can access the full  `/CodeSearchNet-C` dataset from the [link](https://drive.google.com/file/d/1djYReTHiTAPNuF8oZ0AM2dly1wnAOh9s/view?usp=sharing).  
-You can access the full  `/CodeSearchNet` dataset from the [link](https://github.com/microsoft/CodeBERT/tree/master/UniXcoder/downstream-tasks/code-search).  
+You can access the full  `CodeSearchNet-C` dataset from the [link](https://drive.google.com/file/d/1djYReTHiTAPNuF8oZ0AM2dly1wnAOh9s/view?usp=sharing).  
+You can access the full  `CodeSearchNet` dataset from the [link](https://github.com/microsoft/CodeBERT/tree/master/UniXcoder/downstream-tasks/code-search).  
 
 We have released the essential parts of the **RADAR-UniXcoder** implementation.  
