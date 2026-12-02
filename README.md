@@ -1,4 +1,4 @@
-# Structure-Aware Code Retrieval: Achieving Robustness against Code Clones via Clone-Tolerant Alignment
+# RADAR: A Knowledge-Driven Graph System to Structure-Aware Neural Code Retrieval
 We provide the code for **RADAR**.  
 In `/CodeSearchNet-C`, we only include 300 examples from the CodeSearchNet-C dataset for **Java** and **Python**.  
 You can access the full  `CodeSearchNet-C` dataset from the [link](https://drive.google.com/file/d/1djYReTHiTAPNuF8oZ0AM2dly1wnAOh9s/view?usp=sharing).  
